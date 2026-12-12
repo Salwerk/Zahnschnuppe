@@ -43,7 +43,7 @@ footer a{color:var(--ink)}
 <body>
 <main>
   <div class="cover">
-    <img src="cover.jpg" alt="Zahnschnuppe: ein lachender Stern mit Schriftzug, eine Rakete und zwei Kinder in Raumanzügen im Sternenhimmel">
+    <img src="titelbild-2026.jpg" alt="Zahnschnuppe: ein lachender Stern mit Schriftzug, eine Rakete und zwei Kinder in Raumanzügen im Sternenhimmel">
     <button id="start" aria-label="Lied abspielen"><span class="ring"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>Lied abspielen</button>
   </div>
 
@@ -111,7 +111,7 @@ function tick(){
 }
 requestAnimationFrame(tick);
 au.addEventListener('ended',()=>{window.scrollTo({top:0,behavior:'smooth'})});
-if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:'Zahnschnuppe',artist:'Jürgen Schmöckel',album:'Coole Zähne für coole Kids!',artwork:[{src:new URL('cover.jpg',location.href).href,sizes:'1200x1200',type:'image/jpeg'}]})}catch(e){}}
+if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:'Zahnschnuppe',artist:'Jürgen Schmöckel',album:'Coole Zähne für coole Kids!',artwork:[{src:new URL('titelbild-2026.jpg',location.href).href,sizes:'1200x1200',type:'image/jpeg'}]})}catch(e){}}
 // Autoplay versuchen; Browser erlauben Ton meist erst nach einem Tippen
 play();
 }
